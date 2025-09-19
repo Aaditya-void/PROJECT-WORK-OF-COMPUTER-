@@ -11,4 +11,5 @@ CI = P * [(1 + R/100)^T - 1]
 
 AT LAST
 **THE COMPILATION**
-gcc main.c ci.c -o ci_calculator 
+Use the compiler named GCC by Microsoft Corporation.
+OR in terminal(Local) './ci_calculator' write this code if you have 'Clion'
